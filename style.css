@@ -1,0 +1,128 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000000;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 380px;
+    max-width: 95%;
+    padding: 25px;
+
+    background: #000000;
+
+    border: 2px solid #ff1493;
+    border-radius: 25px;
+
+    box-shadow:
+        0 0 10px #ff1493,
+        0 0 25px #ff1493,
+        0 0 45px rgba(255, 20, 147, 0.6);
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 75px;
+    margin-bottom: 15px;
+    padding: 10px;
+
+    background: white;
+    color: black;
+
+    border: 2px solid #ff1493;
+    border-radius: 15px;
+
+    font-size: 28px;
+    text-align: right;
+
+    box-shadow:
+        0 0 8px #ff1493,
+        0 0 18px rgba(255, 20, 147, 0.6);
+}
+
+.top-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.scientific-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 55px;
+
+    border: 2px solid #ff1493;
+    border-radius: 12px;
+
+    background: white;
+    color: black;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 0 6px rgba(255, 20, 147, 0.7);
+}
+
+button:hover {
+    box-shadow:
+        0 0 10px #ff1493,
+        0 0 20px #ff1493;
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+
+/* SCIENTIFIC BUTTONS */
+
+.scientific-buttons button {
+    height: 48px;
+
+    background: white;
+    color: black;
+
+    border: 2px solid #ff1493;
+
+    box-shadow:
+        0 0 7px #ff1493,
+        0 0 15px rgba(255, 20, 147, 0.5);
+
+    font-size: 14px;
+}
+
+
+/* DEL = BLUE */
+
+.delete {
+    background: #256

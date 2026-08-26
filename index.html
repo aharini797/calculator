@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1>Calculator</h1>
+
+        <input type="text" id="display" readonly>
+
+
+        <!-- DELETE / CLEAR -->
+
+        <div class="top-buttons">
+
+            <button class="delete" onclick="deleteLast()">DEL</button>
+
+            <button class="clear" onclick="clearDisplay()">C</button>
+
+        </div>
+
+
+        <!-- SCIENTIFIC BUTTONS -->
+
+        <div class="scientific-buttons">
+
+            <button onclick="scientific('sin')">sin</button>
+
+            <button onclick="scientific('cos')">cos</button>
+
+            <button onclick="scientific('tan')">tan</button>
+
+            <button onclick="scientific('sqrt')">√</button>
+
+            <button onclick="scientific('square')">x²</button>
+
+            <button onclick="scientific('log')">log</button>
+
+            <button onclick="scientific('ln')">ln</button>
+
+            <button onclick="scientific('power')">xʸ</button>
+
+            <button onclick="addToDisplay('(')">(</button>
+
+            <button onclick="addToDisplay(')')">)</button>
+
+            <button onclick="addToDisplay('π')">π</button>
+
+            <button onclick="addToDisplay('e')">e</button>
+
+        </div>
+
+
+        <!-- NUMBER BUTTONS -->
+
+        <div class="buttons">
+
+            <button onclick="addToDisplay('7')">7</button>
+            <button onclick="addToDisplay('8')">8</button>
+            <button onclick="addToDisplay('9')">9</button>
+            <button class="operator" onclick="addToDisplay('/')">÷</button>
+
+
+            <button onclick="addToDisplay('4')">4</button>
+            <button onclick="addToDisplay('5')">5</button>
+            <button onclick="addToDisplay('6')">6</button>
+            <button class="operator" onclick="addToDisplay('*')">×</button>
+
+
+            <button onclick="addToDisplay('1')">1</button>
+            <button onclick="addToDisplay('2')">2</button>
+            <button onclick="addToDisplay('3')">3</button>
+            <button class="operator" onclick="addToDisplay('-')">−</button>
+
+
+            <button onclick="addToDisplay('0')">0</button>
+            <button onclick="addToDisplay('.')">.</button>
+            <button class="operator" onclick="addToDisplay('+')">+</button>
+            <button class="equal" onclick="calculate()">=</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
